@@ -1,0 +1,12 @@
+Os Funcionários são criados diretamente na base de dados para que os clientes não possam interferir com o bom funcionamento do parque
+Já existe uma conta funcionario para testes
+Username: admin
+Password: admin
+
+Também existe já uma conta cliente para testes
+Username: cliente
+Password: cliente
+
+Obrigado :D
+Diogo Soares
+1709393
